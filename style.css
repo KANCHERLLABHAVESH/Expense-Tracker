@@ -1,0 +1,28 @@
+body {
+  background-color: #f8f9fa;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-left: 5px solid green;
+  border-radius: 4px;
+}
+
+#transaction-list li.expense {
+  border-left-color: red;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
